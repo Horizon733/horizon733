@@ -29,11 +29,11 @@ I'm an **AI/ML Consultant & Engineer** based in Mumbai with **6+ years** of expe
 
 | # | Event | Date | Mode |
 |---|-------|------|------|
+| 🎤 | **Speaker at Devfest Mumbai 2026** | Dec 2026 | 📍 In-person |
+| 🎤 | **Judge at GDG Bit and Build Hackathon 2026** | Nov 2026 | 📍 In-person |
 | 🎤 | **How MCP became Type-C for AI** | Oct 2026 | 📍 In-person |
 | 🎤 | **On-Device LLM @ GDG MAD x DroidTribe** | Sep 2026 | 📍 In-person |
 | 🎤 | **Agentic AI: New frontier AI - Ignite Mumbai** | Aug 2026 | 📍 In-person |
-| 🎤 | **Build your Voice AI using only Javascript - JS Meetup Mumbai** | Aug 2026 | 📍 In-person |
-| 🎤 | **Speaker at GDG on Campus SIESGST, Navi Mumbai** | Aug 2026 | 📍 In-person |
 
 ➡️ [See all workshops →](https://dishantg.com)
 <!-- WORKSHOPS:END -->
